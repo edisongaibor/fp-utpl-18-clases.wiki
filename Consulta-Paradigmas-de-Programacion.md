@@ -45,6 +45,11 @@ Lo que la caracteriza es la forma de manejar la información que está basada en
 
 ## Bibliografia *APA*
 
+avier, J., & Sala, R. (n.d.). INTRODUCCIÓN A LA PROGRAMACIÓN. TEORÍA Y PRÁCTICA. Retrieved from https://s3.amazonaws.com/academia.edu.documents/38609102/introduccion_a_la_programacion_teoria_y_practica.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1523234800&Signature=zaRx%2FIz677P8Nb%2FwrJYRT61a3RM%3D&response-content-disposition=inline%3B filename%3DIntroduccion_a_la_Programacion._Teoria_y.pdf
+Cesar Vaca Rodriguez. (2011). Paradigmas de Programacion, 69. Retrieved from https://www.infor.uva.es/~cvaca/asigs/docpar/intro.pdf
+
+
+
 
 
 
