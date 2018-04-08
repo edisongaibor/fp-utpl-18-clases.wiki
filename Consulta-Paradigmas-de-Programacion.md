@@ -1,4 +1,5 @@
 # Paradigmas de Programacion
+![Imagen UTPL](https://www.utpl.edu.ec/riutpl/wp-content/uploads/2017/03/logo-utpl-color-2.png)
 
 Es una coleccion de patrones conceptuales que moldean la forma de razonar sobre problemas, de formular soluciones y de estructurar programas.
 Los paradigmas fundamentales estan asociados a determinados modelos de computo, tambien se asocian a un estilo de prograacion adecuado los cuales a menudo suelen implementar de forma parcial varios paradigmas.
@@ -36,6 +37,15 @@ Hermanas(X, Y):- mujer(X), mujer(Y), padres(X, P, M), padres(Y, P, M)
 
 Un lenguaje de programación orientado a objetos puede ser tanto imperativo como funcional o lógico. 
 Lo que la caracteriza es la forma de manejar la información que está basada en tres conceptos:
+
+* Clase: Tipo de dato con unas determinadas propiedades y una determinada funcionalidad (ejemplo: clase ‘persona’).
+* Objeto:Entidad de una determinada clase con un determinado estado (ejemplo: ‘Pedro’, ‘Sonia’, ...).
+* Herencia:Propiedad por la que es posible construir nuevas clases a partir de clases ya existentes (ejemplo: la clase ‘persona’ podría construirse a partir de la clase ‘ser vivo’).
+*lenguajes que utilizan este paradigma: Java, C++.
+
+## Bibliografia *APA*
+
+
 
 
 
